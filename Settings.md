@@ -2,7 +2,7 @@ You can customize
 
 # Threshold
 
-This sets the minimum temperature that you will be alerted about through the Cold Alarm Time. The default threshold is 32°F or 0°C.
+This sets the minimum temperature that you will be alerted about through the [Cold Alarm Time](https://github.com/yoxjames/ColdSnap/wiki/Settings#cold-alarm-time)e. The default threshold is 32°F or 0°C.
 
 # Weather Data Fuzz
 
@@ -18,4 +18,4 @@ If the location in the home page header doesn't match your exact location, you c
 
 # Cold Alarm Time
 
-Cold Snap will send an alert once a day when the low temperature is either below the Threshold or below a plant's minimum temperature. The time you select is the time you will receive the alert, if applicable.
+Cold Snap will send an alert once a day when the low temperature is either below the [Threshold](https://github.com/yoxjames/ColdSnap/wiki/Settings#threshold)or below a plant's minimum temperature. The time you select is the time you will receive the alert, if applicable.
