@@ -32,3 +32,6 @@ You can further customize your settings. For more information, go to the Setting
 
 Displays developer information about Cold Snap.
 
+## Plant List
+
+The first time using Cold Snap, the plant list will be blank. As you add plants, they will display here.
