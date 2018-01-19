@@ -30,4 +30,5 @@ You can further customize your settings. For more information, go to the Setting
 
 ### About
 
+Displays information about Cold Snap.
 
