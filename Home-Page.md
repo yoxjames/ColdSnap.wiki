@@ -10,7 +10,7 @@ When accessing Cold Snap for the first time, you will see the banner details at 
 
 Displays your defined location, based off your GPS coordinates.
 
-## High and Low Temperatures
+## High and Low Temperature
 
 The high and low temperature for the next 24 hours from when it was last updated.
 
