@@ -1,0 +1,1 @@
+The Cold Snap wiki was created and is maintained by Amanda M. Labby. For comments or requests, [send me an email](https://github.com/amlabby).
