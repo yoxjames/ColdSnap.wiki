@@ -1,13 +1,10 @@
-Welcome to the ColdSnap wiki!
-
-***
-
 # User Guide
 
 ## Getting Started
 
 * [Home Page](https://github.com/yoxjames/ColdSnap/wiki/Home-Page)
-* [Add, Edit, or View a Plant](https://github.com/yoxjames/ColdSnap/wiki/Add,-Edit,-or-View-a-Plant)
+* [Add, Edit, or View a Plant](https://github.com/yoxjames/ColdSnap/wiki/Add-or-Edit-a-Plant)
+* [Managing Plants](https://github.com/yoxjames/ColdSnap/wiki/Managing-Plants)
 
 ## Advanced Options
 
