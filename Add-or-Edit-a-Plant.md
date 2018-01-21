@@ -21,7 +21,3 @@ Complete the following steps the edit a plant. You can edit the plant name, scie
 1. Click on an existing plant from the plant list. The edit plant screen displays.
 
 2. Edit the field(s) and click Save. The updated plant displays in the plant list.
-
-# View a Plant
-
-Once added, all plants display in the plant list on the home page. The minimum temperature is represented with an emoji. To view the minimum temperature in a number format, edit the plant.
