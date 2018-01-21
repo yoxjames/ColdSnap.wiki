@@ -1,4 +1,4 @@
-You can customize 
+Cold Snap already has default settings in place to make sure that you can be alerted if any of your outdoor plants are in danger without having to do any setup. If you want, you can customize the settings here.
 
 ## Threshold
 
@@ -6,7 +6,7 @@ This sets the minimum temperature that you will be alerted about through the [Co
 
 ## Weather Data Fuzz
 
-This option represents your confidence that the high and low temperature data is accurate. The default is 0°F or 0°C.
+Weather can be more unpredictable in some areas and plants can be sensitive to cold temperature, so the Weather Data Fuzz allows you to build in room for error. Selecting to use Weather Data Fuzz will add the number you choose to the minimum Threshold and plant's minimum temperature automatically. For example, if your Threshold is 32°F or 0°C with a 5°F or 5°C fuzz, you will receive an alert from the Cold Alarm time when the low temperature is 37°F or 5°C or below. This defaults to no fuzz, at 0°F or 0°C. No more than 10° of fuzziness can be added.
 
 ## Temperature Scale
 
